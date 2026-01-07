@@ -29,9 +29,6 @@ img{
     border-color: orange;
     border-width: 2%;
 }
-img:hover{
-    transform: rotate(720degr)
-}
 a{
     color: rgb(50, 50, 212);
     text-decoration: none;
